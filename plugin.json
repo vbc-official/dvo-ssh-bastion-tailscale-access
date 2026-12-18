@@ -1,0 +1,17 @@
+{
+  "name": "dvo-ssh-bastion-tailscale-access",
+  "displayName": "Zero-Trust Private Admin Access with Tailscale and SSH Bastions (Truy cập quản trị nội bộ Zero-Trust với Tailscale và SSH Bastion)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-ssh-bastion-tailscale-access",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Zero-Trust Private Admin Access with Tailscale and SSH Bastions | Truy cập quản trị nội bộ Zero-Trust với Tailscale và SSH Bastion - Thay thế cổng SSH công khai và VPN truyền thống",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-ssh-bastion-tailscale-access (Truy cập quản trị nội bộ Zero-Trust với Tailscale và SSH Bastion) to my current task",
+    "Validate inputs and checklist for dvo-ssh-bastion-tailscale-access"
+  ]
+}
